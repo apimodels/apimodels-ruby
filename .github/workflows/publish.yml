@@ -20,6 +20,10 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
-      - uses: rubygems/release-gem@v1
+      - uses: rubygems/configure-rubygems-credentials@v2
         with:
-          setup-trusted-publisher: false
+          owner: '258484'
+      - name: Build and push gem
+        run: |
+          gem build apimodels.gemspec
+          gem push apimodels-sdk-*.gem
