@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 Gem::Specification.new do |spec|
-  spec.name          = "apimodels"
+  spec.name          = "apimodels-sdk"
   spec.version       = "0.1.0"
   spec.authors       = ["APIMODELS"]
   spec.email         = ["support@apimodels.app"]

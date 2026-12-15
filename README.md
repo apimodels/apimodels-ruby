@@ -1,6 +1,6 @@
-# `apimodels` — Official Ruby SDK for APIMODELS
+# `apimodels-sdk` — Official Ruby SDK for APIMODELS
 
-[![Gem Version](https://badge.fury.io/rb/apimodels.svg)](https://rubygems.org/gems/apimodels)
+[![Gem Version](https://badge.fury.io/rb/apimodels-sdk.svg)](https://rubygems.org/gems/apimodels-sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 Zero-dependency Ruby SDK for **[APIMODELS](https://apimodels.app)** — the unified multimodal AI creation studio, [Creator MCP platform](https://apimodels.app/mcp), and REST API covering **190+ video, image, audio, OCR, SVG, and chat models** (`$0.00` billed on failed tasks).
@@ -13,9 +13,9 @@ Zero-dependency Ruby SDK for **[APIMODELS](https://apimodels.app)** — the unif
 ## Installation
 
 ```bash
-gem install apimodels
+gem install apimodels-sdk
 # or in Gemfile:
-gem "apimodels", "~> 0.1.0"
+gem "apimodels-sdk", "~> 0.1.0"
 ```
 
 ## Quickstart
